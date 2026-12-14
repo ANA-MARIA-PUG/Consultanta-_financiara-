@@ -7,4 +7,4 @@ Pagină web de prezentare personală (landing page) pentru activitatea de consul
 - `anann2.jpeg` — fotografie de prezentare utilizată în interfață.
 
 ## Publicare
-Site-ul este găzduit prin **GitHub Pages** din ramura `main` (`/` root).
+Site-ul este găzduit https://ana-maria-pug.github.io/Consultanta-_financiara-/
